@@ -30,8 +30,8 @@ Designed for environments where you are already logged in as `root`, such as an 
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPO_URL>
-cd ubuntu-vps-dev-setup
+git clone https://github.com/dothp-harsh/vps-dev-setup
+cd vps-dev-setup
 ```
 
 Run:
